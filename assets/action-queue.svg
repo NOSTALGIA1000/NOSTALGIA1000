@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 302" width="1000" height="397" role="img" aria-labelledby="title desc">
+<title id="title">π₀.₅ action queue · synthetic inputs</title><desc id="desc">Over 50 control steps, queuing 10 actions per chunk takes five requests. Queuing all 50 takes one.</desc>
+<style>
+text{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Arial,sans-serif;font-weight:600;font-size:26px;fill:#eff8fb}
+@keyframes walk{from{transform:translateX(0)}to{transform:translateX(700px)}}
+.cursor{opacity:0}
+@media (prefers-reduced-motion:no-preference){.cursor{opacity:1;animation:walk 10s steps(50,end) infinite}}
+</style>
+<rect width="760" height="302" rx="12" fill="#0d1d29"/>
+<text x="30" y="39">π₀.₅ action queue · synthetic inputs</text>
+<path d="M30 57H730" stroke="#3a4d58"/>
+<text x="30" y="92">Queue 10 of 50 actions</text>
+<text x="730" y="92" text-anchor="end" style="fill:#74e6cd">5 chunk requests</text>
+<rect x="31" y="107" width="138" height="50" rx="5" fill="#74e6cd" opacity=".08"/>
+<path d="M37 104l6 6-6 6-6-6Z" fill="#74e6cd"/>
+<rect x="171" y="107" width="138" height="50" rx="5" fill="#74e6cd" opacity=".08"/>
+<path d="M177 104l6 6-6 6-6-6Z" fill="#74e6cd"/>
+<rect x="311" y="107" width="138" height="50" rx="5" fill="#74e6cd" opacity=".08"/>
+<path d="M317 104l6 6-6 6-6-6Z" fill="#74e6cd"/>
+<rect x="451" y="107" width="138" height="50" rx="5" fill="#74e6cd" opacity=".08"/>
+<path d="M457 104l6 6-6 6-6-6Z" fill="#74e6cd"/>
+<rect x="591" y="107" width="138" height="50" rx="5" fill="#74e6cd" opacity=".08"/>
+<path d="M597 104l6 6-6 6-6-6Z" fill="#74e6cd"/>
+<path d="M37 126v20M51 126v20M65 126v20M79 126v20M93 126v20M107 126v20M121 126v20M135 126v20M149 126v20M163 126v20M177 126v20M191 126v20M205 126v20M219 126v20M233 126v20M247 126v20M261 126v20M275 126v20M289 126v20M303 126v20M317 126v20M331 126v20M345 126v20M359 126v20M373 126v20M387 126v20M401 126v20M415 126v20M429 126v20M443 126v20M457 126v20M471 126v20M485 126v20M499 126v20M513 126v20M527 126v20M541 126v20M555 126v20M569 126v20M583 126v20M597 126v20M611 126v20M625 126v20M639 126v20M653 126v20M667 126v20M681 126v20M695 126v20M709 126v20M723 126v20" stroke="#74e6cd" stroke-width="7" stroke-linecap="round" opacity=".66"/>
+<text x="30" y="192">Queue all 50 actions</text>
+<text x="730" y="192" text-anchor="end" style="fill:#96c5fd">1 chunk request</text>
+<rect x="31" y="207" width="698" height="50" rx="5" fill="#96c5fd" opacity=".08"/>
+<path d="M37 204l6 6-6 6-6-6Z" fill="#96c5fd"/>
+<path d="M37 226v20M51 226v20M65 226v20M79 226v20M93 226v20M107 226v20M121 226v20M135 226v20M149 226v20M163 226v20M177 226v20M191 226v20M205 226v20M219 226v20M233 226v20M247 226v20M261 226v20M275 226v20M289 226v20M303 226v20M317 226v20M331 226v20M345 226v20M359 226v20M373 226v20M387 226v20M401 226v20M415 226v20M429 226v20M443 226v20M457 226v20M471 226v20M485 226v20M499 226v20M513 226v20M527 226v20M541 226v20M555 226v20M569 226v20M583 226v20M597 226v20M611 226v20M625 226v20M639 226v20M653 226v20M667 226v20M681 226v20M695 226v20M709 226v20M723 226v20" stroke="#96c5fd" stroke-width="7" stroke-linecap="round" opacity=".66"/>
+<path d="M37 126v20M37 226v20" stroke="#fcfeff" stroke-width="7" stroke-linecap="round" class="cursor"/>
+<text x="30" y="284" style="font-size:23px;font-weight:400;fill:#b3cedb">Each bar is one step. Each diamond marks a new request.</text>
+</svg>
